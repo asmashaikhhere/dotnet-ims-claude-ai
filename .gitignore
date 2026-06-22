@@ -1,0 +1,70 @@
+## .NET
+*.swp
+*.*~
+project.lock.json
+.DS_Store
+*.pyc
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+msbuild.log
+msbuild.err
+msbuild.wrn
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# NuGet
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+*.nuget.props
+*.nuget.targets
+
+# User-specific files
+*.rsuser
+
+# ASP.NET
+ScaffoldingReadMe.txt
+
+# Azure
+*.pubxml
+*.pubxml.user
+PublishScripts/
+
+# Environment
+.env
+.env.local
+appsettings.Development.json
+appsettings.Local.json
+
+# Test results
+TestResults/
+coverage/
+*.coveragexml
+
+# Node
+node_modules/
+dist/
+.next/
